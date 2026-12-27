@@ -15,6 +15,8 @@ La réaction-diffusion de **Gray-Scott**, simulée et affichée **en direct dans
 
 ## Lancer
 
+**Télécharger :** [dernière version](https://github.com/glime32/reaction-diffusion/releases/latest), déjà compilé pour Linux x86-64.
+
 ```sh
 make
 ./rd               # motif « corail »

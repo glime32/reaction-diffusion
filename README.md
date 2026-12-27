@@ -15,6 +15,8 @@
 
 ## Run
 
+**Download:** [latest release](https://github.com/glime32/reaction-diffusion/releases/latest), built for Linux x86-64.
+
 ```sh
 make
 ./rd               # "corail" (coral) pattern
